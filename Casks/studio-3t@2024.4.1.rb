@@ -8,7 +8,6 @@ cask "studio-3t@2024.4.1" do
   homepage "https://studio3t.com/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
 
   app "Studio 3T.app"
 end
